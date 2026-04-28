@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Karen Mkrtchyan Resume</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Calibri:wght@400;700&display=swap');
+
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: Calibri, 'Segoe UI', Arial, sans-serif;
+    font-size: 10pt;
+    color: #000;
+    background: #fff;
+  }
+
+  .page {
+    width: 8.5in;
+    min-height: 11in;
+    margin: 0 auto;
+    padding: 0.1in 0.2in 0.1in 0.2in;
+  }
+
+  /* ── Header ── */
+  .header-name {
+    font-size: 18pt;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    margin-bottom: 1px;
+  }
+
+  .header-links {
+    font-size: 9.5pt;
+    color: #000;
+    margin-bottom: 4px;
+  }
+
+  .header-links a {
+    color: #1155CC;
+    text-decoration: underline;
+  }
+
+  .header-links span {
+    margin: 0 4px;
+  }
+
+  /* ── Section ── */
+  .section {
+    margin-bottom: 4px;
+  }
+
+  .section-title {
+    font-size: 10pt;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    border-bottom: 1px solid #000;
+    padding-bottom: 1px;
+    margin-bottom: 3px;
+    margin-top: 4px;
+  }
+
+  /* ── Entry ── */
+  .entry {
+    margin-bottom: 3px;
+  }
+
+  .entry-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+  }
+
+  .entry-title {
+    font-weight: 700;
+    font-size: 10pt;
+  }
+
+  .entry-title a {
+    color: #1155CC;
+    text-decoration: underline;
+    font-weight: 400;
+  }
+
+  .entry-location {
+    font-size: 10pt;
+    white-space: nowrap;
+    margin-left: 8px;
+  }
+
+  .entry-sub {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+  }
+
+  .entry-org {
+    font-weight: 700;
+    font-size: 10pt;
+  }
+
+  .entry-org a {
+    color: #1155CC;
+    text-decoration: underline;
+  }
+
+  .entry-date {
+    font-size: 10pt;
+    white-space: nowrap;
+    margin-left: 8px;
+  }
+
+  .entry-role {
+    font-weight: 700;
+    font-size: 10pt;
+  }
+
+  ul.bullets {
+    list-style-type: disc;
+    margin-left: 18px;
+    margin-top: 1px;
+  }
+
+  ul.bullets li {
+    font-size: 10pt;
+    line-height: 1.25;
+    margin-bottom: 0px;
+  }
+
+  /* Education specific */
+  .edu-row {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .edu-school {
+    font-weight: 700;
+  }
+
+  .edu-loc {
+    white-space: nowrap;
+  }
+
+  .edu-degree {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  /* Skills */
+  .skills-block p {
+    font-size: 10pt;
+    line-height: 1.25;
+    margin-bottom: 0px;
+  }
+
+  /* Incoming italic */
+  .incoming {
+    font-style: italic;
+    font-weight: 700;
+  }
+
+  @media print {
+    body { background: #fff; }
+    .page {
+      width: 8.5in;
+      padding: 0.5in 0.2in;
+      margin: 0;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- HEADER -->
+  <div class="header-name">KAREN MKRTCHYAN</div>
+  <div class="header-links">
+    <a href="https://github.com/karenMkrtchyan">github.com/karenMkrtchyan</a>
+    <span>|</span>
+    <a href="https://linkedin.com/in/karenmkr">linkedin.com/in/karenmkr</a>
+    <span>|</span>
+    <a href="https://bit.ly/Karens_site">bit.ly/Karens_site</a>
+    <span>|</span>
+    (747) 270-3196
+    <span>|</span>
+    kmkrtchy@usc.edu
+  </div>
+
+  <!-- EDUCATION -->
+  <div class="section">
+    <div class="section-title">Education</div>
+    <div class="entry">
+      <div class="edu-row">
+        <span class="edu-school">University of Southern California</span>
+        <span class="edu-loc">Los Angeles, USA</span>
+      </div>
+      <div class="edu-degree">
+        <span><strong>B.S. of Computer Engineering and Science,</strong> Minor in Cybersecurity</span>
+        <span>May 2027</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- EXPERIENCE -->
+  <div class="section">
+    <div class="section-title">Experience</div>
+
+    <!-- Amazon -->
+    <div class="entry">
+      <div class="entry-header">
+        <span class="entry-title"><em>(Incoming) Software Engineering Intern</em></span>
+        <span class="entry-location">San Diego, CA</span>
+      </div>
+      <div class="entry-sub">
+        <span class="entry-org">Amazon</span>
+        <span class="entry-date">May – August 2026</span>
+      </div>
+      <ul class="bullets">
+        <li>Agentic workflows with LangChain, Python, and AWS technologies</li>
+      </ul>
+    </div>
+
+    <!-- ML Researcher -->
+    <div class="entry">
+      <div class="entry-header">
+        <span class="entry-title">Machine Learning Researcher</span>
+        <span class="entry-location">Remote</span>
+      </div>
+      <div class="entry-sub">
+        <span class="entry-org">Independent, preview at <a href="https://openreview.net/forum?id=79igg0kRtd">https://openreview.net/forum?id=79igg0kRtd</a></span>
+        <span class="entry-date">August 2025 – Present</span>
+      </div>
+      <ul class="bullets">
+        <li>Co-Authored a paper on universality by examining internal circuits for different LLM families. Accepted to ICLR &amp; ACL 2026.</li>
+        <li>Engineering benchmarks and data for interpretability experiments. Built and documented a modular experimentation pipeline.</li>
+      </ul>
+    </div>
+
+    <!-- USC Michelson -->
+    <div class="entry">
+      <div class="entry-header">
+        <span class="entry-title">Machine Learning Engineering Intern</span>
+        <span class="entry-location">Los Angeles, CA</span>
+      </div>
+      <div class="entry-sub">
+        <span class="entry-org">USC Michelson Center Convergent Science Institute</span>
+        <span class="entry-date">June – August 2025</span>
+      </div>
+      <ul class="bullets">
+        <li>Developed an AI/ML achieving &gt;90% accuracy detecting and classifying cancer cells on blood images with PyTorch, W&amp;B, &amp; Scikit.</li>
+        <li>Trained and validated segmentation and classification models and integrated them as nodes in modular pipeline.</li>
+      </ul>
+    </div>
+
+    <!-- Bionaut -->
+    <div class="entry">
+      <div class="entry-header">
+        <span class="entry-title">Systems Engineering Intern</span>
+        <span class="entry-location">Los Angeles, CA</span>
+      </div>
+      <div class="entry-sub">
+        <span class="entry-org">Bionaut Labs</span>
+        <span class="entry-date">December 2023 – September 2024</span>
+      </div>
+      <ul class="bullets">
+        <li>Increased motion-planning accuracy by 30% by developing a magnetic field simulation for micro-robots in Python and Rust.</li>
+        <li>Reduced machine-vision object positioning error by 40% through closed-loop camera calibration with a 6-axis robotic arm.</li>
+        <li>Shortened validation time by 30% by automating Jira + Confluence workflows with n8n and building data visualization tools.</li>
+      </ul>
+    </div>
+
+    <!-- Fermilab -->
+    <div class="entry">
+      <div class="entry-header">
+        <span class="entry-title">Software Engineering Intern</span>
+        <span class="entry-location">Chicago, IL</span>
+      </div>
+      <div class="entry-sub">
+        <span class="entry-org">Fermi National Accelerator Laboratory</span>
+        <span class="entry-date">June – August 2024</span>
+      </div>
+      <ul class="bullets">
+        <li>Raised neutrino-interaction simulation accuracy 8% by R&amp;D-ing a novel simulation technique to model 'friction' better.</li>
+        <li>Reduced data analysis pipeline runtime by 30% on HPC clusters by developing C++ modules to parallelize workloads.</li>
+        <li>Presented findings to a panel of scientists orally and paper. Published paper at <a href="https://inspirehep.net/literature/2824641">https://inspirehep.net/literature/2824641</a>.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- LEADERSHIP & INVOLVEMENT -->
+  <div class="section">
+    <div class="section-title">Leadership &amp; Involvement</div>
+
+    <!-- Summit -->
+    <div class="entry">
+      <div class="entry-header">
+        <span class="entry-title">Summit AEO/GEO Saas &amp; Consultancy (<a href="https://summit-geo.net">summit-geo.net</a>)</span>
+        <span class="entry-location">Los Angeles, CA</span>
+      </div>
+      <div class="entry-sub">
+        <span class="entry-role">Co-Founder &amp; CTO</span>
+        <span class="entry-date">August 2025 – Present</span>
+      </div>
+      <ul class="bullets">
+        <li>Ideated, designed, and built an MVP in 9 weeks with pm, co-dev, and designer through USC's startup incubator LavaLab (4.6% acceptance rate). Co-pitch for 200+ attendees and 3 judges. Partnered with USC based accelerator program Troylabs.</li>
+        <li>Lead developer, shaping product roadmap and feature implementations through agile iteration of Summit. Built full-stack dashboard with React, Next, &amp; TypeScript frontend; Express &amp; Typescript backend; Firestore, Vercel, &amp; AWS infrastructure.</li>
+      </ul>
+    </div>
+
+    <!-- Veena -->
+    <div class="entry">
+      <div class="entry-header">
+        <span class="entry-title">Veena - AI-Native Digital Audio Workstation (<a href="https://veena.studio">veena.studio</a>)</span>
+        <span class="entry-location">Los Angeles, CA</span>
+      </div>
+      <div class="entry-sub">
+        <span class="entry-role">Founding Engineer</span>
+        <span class="entry-date">November 2024 – September 2025</span>
+      </div>
+      <ul class="bullets">
+        <li>Empowered novice musicians to use AI-native generative music composition workflows with a web DAW.</li>
+        <li>Integrated HuggingFace transformer models in Python for context-aware MIDI &amp; MP3 track generation.</li>
+      </ul>
+    </div>
+
+    <!-- Cross-Broker -->
+    <div class="entry">
+      <div class="entry-header">
+        <span class="entry-title">Cross-Broker Trading Platform (SaaS)</span>
+        <span class="entry-location">Los Angeles, CA</span>
+      </div>
+      <div class="entry-sub">
+        <span class="entry-role">Full Stack Developer</span>
+        <span class="entry-date">September 2023 – Present</span>
+      </div>
+      <ul class="bullets">
+        <li>Deployed automated stock-trading algorithms using agentic LLMs to scrape and process market filings.</li>
+        <li>Processing over 2000 transactions daily across 8 brokerages for 50+ users with a secure backend using Python &amp; FastAPI.</li>
+      </ul>
+    </div>
+
+    <!-- FPGA Surfers -->
+    <div class="entry">
+      <div class="entry-header">
+        <span class="entry-title">FPGA Surfers – Endless Lane-Dodging Game (<a href="https://github.com/KarenMkrtchyan/FPGA_Surfers">github.com/KarenMkrtchyan/FPGA_Surfers</a>)</span>
+        <span class="entry-location">Los Angeles, CA</span>
+      </div>
+      <div class="entry-sub">
+        <span class="entry-role">Hardware Engineer</span>
+        <span class="entry-date">2024</span>
+      </div>
+      <ul class="bullets">
+        <li>Implemented a real-time 640×480 @ 60 Hz VGA game  in Verilog on a Nexys A7 FPGA, with BRAM-based sprite rendering, multi-frame animation, and bounding-box collision detection running at a 25 MHz pixel clock.</li>
+      </ul>
+    </div>
+
+    <!-- AESA -->
+    <div class="entry">
+      <div class="entry-header">
+        <span class="entry-title">Armenian Engineers and Scientist Association, USC Chapter</span>
+        <span class="entry-location">Los Angeles, CA</span>
+      </div>
+      <div class="entry-sub">
+        <span class="entry-role">Founding Board Member</span>
+        <span class="entry-date">September 2025 – Present</span>
+      </div>
+      <ul class="bullets">
+        <li>Hosted discussion panel with founders of Service Titan (8Billion valuation) with over 120 attendees</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- SKILLS -->
+  <div class="section">
+    <div class="section-title">Skills</div>
+    <div class="skills-block">
+      <p><strong>Programming Languages:</strong> Advanced in C/C++, Python, TS/JS. Intermediate in Java, Go, and Swift</p>
+      <p><strong>Web Technologies:</strong> Full Stack with React, Next, Express, Docker, and Cloud Technologies (AWS, Azure, Firebase)</p>
+      <p><strong>AI Tools:</strong> PyTorch, TensorFlow, LangChain/Graph, TransformerLense, W&amp;B, Scikit-learn, Embedded Machine vision</p>
+      <p><strong>Database tools:</strong> PostgreSQL, SQLite, Redis, MongoDB (No SQL), ER Diagrams</p>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
